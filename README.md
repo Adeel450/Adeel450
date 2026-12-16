@@ -138,10 +138,16 @@ My work sits where infrastructure meets business continuity: reproducible enviro
 
 ## Featured Work
 
+Public code is linked where available; other items are production or client work without a public repository.
+
 <table>
 <tr>
-<td valign="top" width="34%"><b>Hyperscale OpenEdX on AWS EKS</b><br /><sub>AWS, EKS, Terraform, WAF, Aurora, CloudFront</sub></td>
-<td valign="top">Hybrid architecture on Amazon EKS with Horizontal Pod Autoscaling. Aurora RDS, ElastiCache, CloudFront and WAF front a secure learning platform holding <b>99.99% availability</b> through enrolment spikes. Every environment is reproducible from Terraform in minutes.</td>
+<td valign="top" width="34%"><b><a href="https://github.com/Adeel450/terraform-drift-detector">Terraform Drift Detector</a></b><br /><sub>Go, Terraform, AWS, Azure, GCP</sub></td>
+<td valign="top">Cloud-agnostic drift detection that compares Terraform state against live cloud APIs and reports deleted resources, modified attributes, and tag changes via CLI, JSON, and a web dashboard. Side-effect free: it never runs plan or apply.</td>
+</tr>
+<tr>
+<td valign="top" width="34%"><b><a href="https://github.com/Adeel450/OpenEdX-Deployment-on-Kubernetes">Hyperscale OpenEdX on AWS EKS</a></b><br /><sub>AWS, EKS, Terraform, WAF, RDS MySQL, CloudFront</sub></td>
+<td valign="top">Hybrid architecture on Amazon EKS with Horizontal Pod Autoscaling. RDS MySQL (Multi-AZ), ElastiCache, CloudFront and WAF front a secure learning platform holding <b>99.99% availability</b> through enrolment spikes. Every environment is reproducible from Terraform in minutes.</td>
 </tr>
 <tr>
 <td valign="top"><b>High Availability Neo4j Migration</b><br /><sub>Neo4j Enterprise, Bash, Linux</sub></td>
