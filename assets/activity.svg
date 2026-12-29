@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 400" width="1000" height="400" font-family="Arial,sans-serif">
+<title>Weekly GitHub activity · 31 Dec 2025 – 29 Dec 2026</title>
+<desc>238 contributions across 48 active days. Longest streak in this period was 5 days.</desc>
+<defs>
+<linearGradient id="bg" x2="1" y2=".5"><stop stop-color="#091326"/><stop offset="1" stop-color="#0d2046"/></linearGradient>
+<linearGradient id="bar" x2="0" y2="1"><stop stop-color="#8edfff"/><stop offset=".45" stop-color="#4b92ff"/><stop offset="1" stop-color="#3259de"/></linearGradient>
+<pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".8" fill="#88b9ff" opacity=".16"/></pattern>
+</defs>
+<style>
+@media(prefers-reduced-motion:no-preference){
+.bar{transform-origin:0 342px;animation:rise .65s ease-out backwards}
+@keyframes rise{from{transform:scaleY(.4)}to{transform:scaleY(1)}}
+}
+</style>
+<rect width="1000" height="400" rx="20" fill="url(#bg)"/>
+<path d="M38 49h10l7-17 10 30 8-19 5 6h11" fill="none" stroke="#72cfff" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="104" y="56" fill="#eef5ff" font-size="28" font-weight="bold">GitHub activity</text>
+<text x="960" y="54" fill="#aac4ed" text-anchor="end" font-size="20">31 Dec 2025 – 29 Dec 2026</text>
+<path d="M40 81H960" stroke="#263e67"/>
+<rect x="40" y="198" width="920" height="144" fill="url(#dots)"/>
+<text x="40" y="142" font-size="46" font-weight="bold" fill="#ecf5ff">238</text><text x="40" y="173" font-size="20" fill="#a5bfee">Contributions</text>
+<path d="M250 106v65" stroke="#2a436b"/>
+<text x="280" y="142" font-size="46" font-weight="bold" fill="#ecf5ff">48</text><text x="280" y="173" font-size="20" fill="#a5bfee">Active days</text>
+<path d="M490 106v65" stroke="#2a436b"/>
+<text x="520" y="142" font-size="46" font-weight="bold" fill="#ecf5ff">5</text><text x="520" y="173" font-size="20" fill="#a5bfee">Best streak · days</text>
+<path d="M730 106v65" stroke="#2a436b"/>
+<text x="760" y="142" font-size="46" font-weight="bold" fill="#ecf5ff">84</text><text x="760" y="173" font-size="20" fill="#a5bfee">Best week</text>
+<path d="M40 206H960" stroke="#28416c" stroke-dasharray="4 6"/>
+<path d="M40 274H960" stroke="#28416c" stroke-dasharray="4 6"/>
+<path d="M40 342H960" stroke="#28416c" stroke-dasharray="4 6"/>
+<rect class="bar" style="animation-delay:0ms" x="40.0" y="338" width="12" height="4" rx="3" fill="#304771"><title>31 Dec · 0</title></rect>
+<text x="40.0" y="375" font-size="17" fill="#9eb6db">31 Dec</text>
+<rect class="bar" style="animation-delay:12ms" x="57.75" y="338" width="12" height="4" rx="3" fill="#304771"><title>07 Jan · 0</title></rect>
+<rect class="bar" style="animation-delay:24ms" x="75.5" y="338" width="12" height="4" rx="3" fill="#304771"><title>14 Jan · 0</title></rect>
+<rect class="bar" style="animation-delay:36ms" x="93.25" y="337" width="12" height="5" rx="3" fill="url(#bar)"><title>21 Jan · 3</title></rect>
+<rect class="bar" style="animation-delay:48ms" x="111.0" y="338" width="12" height="4" rx="3" fill="url(#bar)"><title>28 Jan · 2</title></rect>
+<rect class="bar" style="animation-delay:60ms" x="128.75" y="206" width="12" height="136" rx="3" fill="url(#bar)"><title>04 Feb · 84</title></rect>
+<rect class="bar" style="animation-delay:72ms" x="146.5" y="284" width="12" height="58" rx="3" fill="url(#bar)"><title>11 Feb · 36</title></rect>
+<rect class="bar" style="animation-delay:84ms" x="164.25" y="338" width="12" height="4" rx="3" fill="url(#bar)"><title>18 Feb · 1</title></rect>
+<rect class="bar" style="animation-delay:96ms" x="182.0" y="338" width="12" height="4" rx="3" fill="#304771"><title>25 Feb · 0</title></rect>
+<text x="182.0" y="375" font-size="17" fill="#9eb6db">25 Feb</text>
+<rect class="bar" style="animation-delay:108ms" x="199.75" y="338" width="12" height="4" rx="3" fill="url(#bar)"><title>04 Mar · 1</title></rect>
+<rect class="bar" style="animation-delay:120ms" x="217.5" y="338" width="12" height="4" rx="3" fill="#304771"><title>11 Mar · 0</title></rect>
+<rect class="bar" style="animation-delay:132ms" x="235.25" y="338" width="12" height="4" rx="3" fill="#304771"><title>18 Mar · 0</title></rect>
+<rect class="bar" style="animation-delay:144ms" x="253.0" y="338" width="12" height="4" rx="3" fill="#304771"><title>25 Mar · 0</title></rect>
+<rect class="bar" style="animation-delay:156ms" x="270.75" y="338" width="12" height="4" rx="3" fill="#304771"><title>01 Apr · 0</title></rect>
+<rect class="bar" style="animation-delay:168ms" x="288.5" y="338" width="12" height="4" rx="3" fill="#304771"><title>08 Apr · 0</title></rect>
+<rect class="bar" style="animation-delay:180ms" x="306.25" y="338" width="12" height="4" rx="3" fill="#304771"><title>15 Apr · 0</title></rect>
+<rect class="bar" style="animation-delay:192ms" x="324.0" y="338" width="12" height="4" rx="3" fill="#304771"><title>22 Apr · 0</title></rect>
+<text x="324.0" y="375" font-size="17" fill="#9eb6db">22 Apr</text>
+<rect class="bar" style="animation-delay:204ms" x="341.75" y="338" width="12" height="4" rx="3" fill="#304771"><title>29 Apr · 0</title></rect>
+<rect class="bar" style="animation-delay:216ms" x="359.5" y="338" width="12" height="4" rx="3" fill="#304771"><title>06 May · 0</title></rect>
+<rect class="bar" style="animation-delay:228ms" x="377.25" y="338" width="12" height="4" rx="3" fill="#304771"><title>13 May · 0</title></rect>
+<rect class="bar" style="animation-delay:240ms" x="395.0" y="338" width="12" height="4" rx="3" fill="#304771"><title>20 May · 0</title></rect>
+<rect class="bar" style="animation-delay:252ms" x="412.75" y="327" width="12" height="15" rx="3" fill="url(#bar)"><title>27 May · 9</title></rect>
+<rect class="bar" style="animation-delay:264ms" x="430.5" y="338" width="12" height="4" rx="3" fill="#304771"><title>03 Jun · 0</title></rect>
+<rect class="bar" style="animation-delay:276ms" x="448.25" y="334" width="12" height="8" rx="3" fill="url(#bar)"><title>10 Jun · 5</title></rect>
+<rect class="bar" style="animation-delay:288ms" x="466.0" y="338" width="12" height="4" rx="3" fill="#304771"><title>17 Jun · 0</title></rect>
+<text x="466.0" y="375" font-size="17" fill="#9eb6db">17 Jun</text>
+<rect class="bar" style="animation-delay:300ms" x="483.75" y="338" width="12" height="4" rx="3" fill="#304771"><title>24 Jun · 0</title></rect>
+<rect class="bar" style="animation-delay:312ms" x="501.5" y="338" width="12" height="4" rx="3" fill="#304771"><title>01 Jul · 0</title></rect>
+<rect class="bar" style="animation-delay:324ms" x="519.25" y="338" width="12" height="4" rx="3" fill="#304771"><title>08 Jul · 0</title></rect>
+<rect class="bar" style="animation-delay:336ms" x="537.0" y="305" width="12" height="37" rx="3" fill="url(#bar)"><title>15 Jul · 23</title></rect>
+<rect class="bar" style="animation-delay:348ms" x="554.75" y="324" width="12" height="18" rx="3" fill="url(#bar)"><title>22 Jul · 11</title></rect>
+<rect class="bar" style="animation-delay:360ms" x="572.5" y="326" width="12" height="16" rx="3" fill="url(#bar)"><title>29 Jul · 10</title></rect>
+<rect class="bar" style="animation-delay:372ms" x="590.25" y="329" width="12" height="13" rx="3" fill="url(#bar)"><title>05 Aug · 8</title></rect>
+<rect class="bar" style="animation-delay:384ms" x="608.0" y="338" width="12" height="4" rx="3" fill="#304771"><title>12 Aug · 0</title></rect>
+<text x="608.0" y="375" font-size="17" fill="#9eb6db">12 Aug</text>
+<rect class="bar" style="animation-delay:396ms" x="625.75" y="338" width="12" height="4" rx="3" fill="#304771"><title>19 Aug · 0</title></rect>
+<rect class="bar" style="animation-delay:408ms" x="643.5" y="338" width="12" height="4" rx="3" fill="#304771"><title>26 Aug · 0</title></rect>
+<rect class="bar" style="animation-delay:420ms" x="661.25" y="336" width="12" height="6" rx="3" fill="url(#bar)"><title>02 Sep · 4</title></rect>
+<rect class="bar" style="animation-delay:432ms" x="679.0" y="337" width="12" height="5" rx="3" fill="url(#bar)"><title>09 Sep · 3</title></rect>
+<rect class="bar" style="animation-delay:444ms" x="696.75" y="334" width="12" height="8" rx="3" fill="url(#bar)"><title>16 Sep · 5</title></rect>
+<rect class="bar" style="animation-delay:456ms" x="714.5" y="338" width="12" height="4" rx="3" fill="#304771"><title>23 Sep · 0</title></rect>
+<rect class="bar" style="animation-delay:468ms" x="732.25" y="338" width="12" height="4" rx="3" fill="url(#bar)"><title>30 Sep · 2</title></rect>
+<rect class="bar" style="animation-delay:480ms" x="750.0" y="338" width="12" height="4" rx="3" fill="#304771"><title>07 Oct · 0</title></rect>
+<text x="750.0" y="375" font-size="17" fill="#9eb6db">07 Oct</text>
+<rect class="bar" style="animation-delay:492ms" x="767.75" y="338" width="12" height="4" rx="3" fill="#304771"><title>14 Oct · 0</title></rect>
+<rect class="bar" style="animation-delay:504ms" x="785.5" y="338" width="12" height="4" rx="3" fill="#304771"><title>21 Oct · 0</title></rect>
+<rect class="bar" style="animation-delay:516ms" x="803.25" y="338" width="12" height="4" rx="3" fill="#304771"><title>28 Oct · 0</title></rect>
+<rect class="bar" style="animation-delay:528ms" x="821.0" y="338" width="12" height="4" rx="3" fill="#304771"><title>04 Nov · 0</title></rect>
+<rect class="bar" style="animation-delay:540ms" x="838.75" y="338" width="12" height="4" rx="3" fill="#304771"><title>11 Nov · 0</title></rect>
+<rect class="bar" style="animation-delay:552ms" x="856.5" y="338" width="12" height="4" rx="3" fill="#304771"><title>18 Nov · 0</title></rect>
+<rect class="bar" style="animation-delay:564ms" x="874.25" y="338" width="12" height="4" rx="3" fill="#304771"><title>25 Nov · 0</title></rect>
+<rect class="bar" style="animation-delay:576ms" x="892.0" y="338" width="12" height="4" rx="3" fill="#304771"><title>02 Dec · 0</title></rect>
+<text x="892.0" y="375" font-size="17" fill="#9eb6db">02 Dec</text>
+<rect class="bar" style="animation-delay:588ms" x="909.75" y="338" width="12" height="4" rx="3" fill="#304771"><title>09 Dec · 0</title></rect>
+<rect class="bar" style="animation-delay:600ms" x="927.5" y="310" width="12" height="32" rx="3" fill="url(#bar)"><title>16 Dec · 20</title></rect>
+<rect class="bar" style="animation-delay:612ms" x="945.25" y="324" width="12" height="18" rx="3" fill="url(#bar)"><title>23 Dec · 11</title></rect>
+</svg>

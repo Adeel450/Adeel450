@@ -146,8 +146,10 @@ I built a [drift detector](https://github.com/Adeel450/terraform-drift-detector)
 
 </details>
 
+<img width="100%" src="./assets/activity.svg" alt="31 Dec 2025 to 29 Dec 2026 · 238 GitHub contributions across 48 active days · 5-day best streak" />
+
 <details>
-<summary>GitHub activity</summary>
+<summary>View live GitHub streak</summary>
 **Cloud & infrastructure**
 
 <p>
@@ -272,8 +274,10 @@ I built a [drift detector](https://github.com/Adeel450/terraform-drift-detector)
 
 </details>
 
+<img width="100%" src="./assets/activity.svg" alt="31 Dec 2025 to 29 Dec 2026 · 238 GitHub contributions across 48 active days · 5-day best streak" />
+
 <details>
-<summary>GitHub activity</summary>
+<summary>View live GitHub streak</summary>
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Adeel450&amp;theme=dark&amp;hide_border=true&amp;background=070D1C&amp;stroke=243651&amp;ring=659AFF&amp;fire=84B5FF&amp;currStreakLabel=84B5FF&amp;sideLabels=C4D2EB&amp;dates=93A5C4&amp;currStreakNum=FFFFFF&amp;sideNums=FFFFFF" alt="Adeel450 GitHub contribution streak" />
 </p>
