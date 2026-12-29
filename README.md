@@ -1,36 +1,40 @@
-<img align="right" width="21%" src="./assets/cluster.svg" alt="Animated cloud server stack" />
+<img src="./assets/identity.svg" width="100%" alt="Adeel Munir · Senior DevOps Engineer · @Adeel450" />
 
-## Hey, I’m Adeel 👋
+<p align="center">
+  <a href="https://adeel-munir.vercel.app/"><b>Portfolio ↗</b></a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/adeel-awan450/"><b>LinkedIn</b></a> &nbsp; · &nbsp;
+  <a href="mailto:adeel.zixer11@gmail.com"><b>Email</b></a> &nbsp; · &nbsp;
+  <a href="https://adeel-munir.vercel.app/Muhammad-Adeel-Munir.pdf?v=7821c26c"><b>CV ↓</b></a>
+</p>
 
-**Senior DevOps Engineer** · IKONIC · Pakistan
+I’m **Adeel**, a cloud engineer based in **Pakistan**. At **IKONIC**, I run Kubernetes clusters across AWS regions and build Terraform modules that bring up new environments in minutes.
 
-I build tools that catch infrastructure drift and automate releases. At work, I run Kubernetes clusters across AWS regions and help teams recover faster when things break.
+I built a [drift detector](https://github.com/Adeel450/terraform-drift-detector) to answer one question. *What changed in the cloud since the last Terraform run?*
 
-[Portfolio](https://adeel-munir.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/adeel-awan450/) · [Email](mailto:adeel.zixer11@gmail.com) · [CV (PDF)](https://adeel-munir.vercel.app/Muhammad-Adeel-Munir.pdf?v=7821c26c)
+### Featured repositories
 
-### What I’m building
+<p align="center">
+  <a href="https://github.com/Adeel450/terraform-drift-detector"><img src="./assets/drift.svg" width="358" alt="Terraform Drift Detector · Go CLI and dashboard for AWS, Azure and GCP" /></a>
+  <a href="https://github.com/Adeel450/OpenEdX-Deployment-on-Kubernetes"><img src="./assets/edx.svg" width="358" alt="Open edX on EKS · Terraform and Kubernetes for an autoscaling learning platform" /></a>
+</p>
 
-| Repository | What’s inside |
-| :--- | :--- |
-| [**Terraform Drift Detector**](https://github.com/Adeel450/terraform-drift-detector) | Read-only drift checks across AWS, Azure and GCP with a Go CLI and dashboard. |
-| [**Open edX on EKS**](https://github.com/Adeel450/OpenEdX-Deployment-on-Kubernetes) | Terraform and Kubernetes manifests for an autoscaling learning platform. |
-| [**Flask + CloudWatch**](https://github.com/Adeel450/flask-cloudwatch-monitoring) | Publish custom metrics from a Flask app on EC2 using Python. |
+**More code** &nbsp; [Flask + CloudWatch](https://github.com/Adeel450/flask-cloudwatch-monitoring) &nbsp; · &nbsp; [Jenkins shared libraries](https://github.com/Adeel450/jenkins-shared-libraries) &nbsp; · &nbsp; [All repositories →](https://github.com/Adeel450?tab=repositories)
 
-### Daily toolkit
+### Infrastructure & tooling
 
-<p>
-  <img src="./assets/tools/kubernetes.svg" width="6%" alt="Kubernetes" /> &nbsp;
-  <img src="./assets/tools/terraform.svg" width="6%" alt="Terraform" /> &nbsp;
-  <img src="./assets/tools/docker.svg" width="6%" alt="Docker" /> &nbsp;
-  <img src="./assets/tools/githubactions.svg" width="6%" alt="GitHub Actions" /> &nbsp;
-  <img src="./assets/tools/prometheus.svg" width="6%" alt="Prometheus" /> &nbsp;
-  <img src="./assets/tools/grafana.svg" width="6%" alt="Grafana" /> &nbsp;
-  <img src="./assets/tools/python.svg" width="6%" alt="Python" /> &nbsp;
-  <img src="./assets/tools/git.svg" width="6%" alt="Git" />
+<p align="center">
+  <img src="./assets/tools/aws.svg" width="72" alt="AWS" />
+  <img src="./assets/tools/kubernetes.svg" width="72" alt="Kubernetes" />
+  <img src="./assets/tools/terraform.svg" width="72" alt="Terraform" />
+  <img src="./assets/tools/docker.svg" width="72" alt="Docker" />
+  <img src="./assets/tools/githubactions.svg" width="72" alt="Actions" />
+  <img src="./assets/tools/prometheus.svg" width="72" alt="Prometheus" />
+  <img src="./assets/tools/grafana.svg" width="72" alt="Grafana" />
+  <img src="./assets/tools/python.svg" width="72" alt="Python" />
 </p>
 
 <details>
-<summary>More tools and infrastructure work</summary>
+<summary>Full stack and production case studies</summary>
 
 | Area | Technologies |
 | :--- | :--- |
