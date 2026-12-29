@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 224 206" width="224" height="206">
+<title>Deploying to a cloud cluster</title>
+<style>
+.beacon{animation:blink 2.3s steps(2,end) infinite}
+.flow{stroke-dasharray:5 27;animation:run 2s linear infinite}
+.top{animation:float 4s ease-in-out infinite}
+@keyframes blink{50%{opacity:.25}}
+@keyframes run{to{stroke-dashoffset:-64}}
+@keyframes float{50%{transform:translateY(-6px)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs>
+<linearGradient id="lid" x2="1" y2="1"><stop stop-color="#86ceff"/><stop offset="1" stop-color="#3055fa"/></linearGradient>
+<linearGradient id="side" x2="0" y2="1"><stop stop-color="#133780"/><stop offset="1" stop-color="#070e26"/></linearGradient>
+<g id="server" stroke-linejoin="round">
+<path d="M42 0 112 34 182 0V23L112 57 42 23Z" fill="url(#side)" stroke="#4679ee" stroke-width="2"/>
+<path d="M42 0 112-34 182 0 112 34Z" fill="url(#lid)" stroke="#92d6ff" stroke-width="1.6"/>
+<path d="M112 34v23l70-34V0Z" fill="#081638" stroke="#4679ee"/>
+<path d="m54 17 28 14" stroke="#071735" stroke-width="6" stroke-linecap="round"/>
+<path d="m54 17 18 9" stroke="#8dcdff" stroke-width="3" stroke-linecap="round"/>
+<circle class="beacon" cx="97" cy="38" r="3" fill="#61ffda"/>
+<path d="M129 34v6m7-9v6m7-10v6m7-9v6m7-9v6m7-10v6" stroke="#5e92ff" stroke-width="3"/>
+</g>
+<path id="circuit" d="M8 128l32-16 72 36 72-36 32 16M20 162l34-17 58 29 58-29 34 17M72 191l40-20 40 20"/>
+</defs>
+<g fill="none" stroke-width="2"><use xlink:href="#circuit" stroke="#4574dc"/><use xlink:href="#circuit" class="flow" stroke="#94e6ff"/></g>
+<g fill="#75bfff" stroke="#3159c5" stroke-width="2"><circle cx="8" cy="128" r="4"/><circle cx="216" cy="128" r="4"/><circle cx="20" cy="162" r="4"/><circle cx="204" cy="162" r="4"/><circle cx="72" cy="191" r="4"/><circle cx="152" cy="191" r="4"/></g>
+<use xlink:href="#server" y="112"/><use xlink:href="#server" y="80"/>
+<g class="top">
+<use xlink:href="#server" y="48"/>
+<g transform="translate(112 48) scale(1 .5) rotate(45)">
+<rect x="-29" y="-29" width="58" height="58" rx="10" fill="#0a2158"/>
+<path d="m-16-10 11 10-11 10m15 0h16" fill="none" stroke="white" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</g></g>
+<path d="M22 45h16m-8-8v16m158-23h12m-6-6v12m6 42h16m-8-8v16" fill="none" stroke="#639aff" stroke-width="3" stroke-linecap="round"/>
+</svg>
