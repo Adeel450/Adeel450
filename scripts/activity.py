@@ -10,12 +10,14 @@ class Calendar(HTMLParser):
     def __init__(self):
         super().__init__()
         self.days = {}
+        self.levels = {}
         self.counts = {}
         self.tooltip = None
 
     def handle_starttag(self, tag, attrs):
         fields = dict(attrs)
         if tag == 'td' and fields.get('data-date'):
+            self.levels[fields['id']] = int(fields['data-level'])
             self.days[fields['id']] = date.fromisoformat(fields['data-date'])
         if tag == 'tool-tip':
             self.tooltip = fields.get('for')
@@ -39,12 +41,41 @@ def read_calendar():
     with urlopen(request, timeout=30) as response:
         parser.feed(response.read().decode())
     data = {day: parser.counts[key] for key, day in parser.days.items()}
+    return {day: (data[day], parser.levels[key]) for key, day in parser.days.items()}
+
+
+def calendar_svg(days):
+    start, end = min(days), max(days)
+    origin = start - timedelta(days=(start.weekday()+1) % 7)
+    colors = ['#1b3256', '#295acc', '#398cff', '#54beff', '#94efff']
+    total = sum(count for count, level in days.values())
+    content = [f'''<path d="M40 403H960" stroke="#30476a"/>
+<text x="40" y="452" fill="#f1f7ff" font-size="27" font-weight="bold">{total:,} contributions in the last year</text>
+<text x="960" y="451" fill="#a3bada" text-anchor="end" font-size="18">As of {end:%d %b %Y}</text>''']
+    def label(x, y, value):
+        content.append(f'<text x="{x}" y="{y}" fill="#a9c0e5" font-size="16">{value}</text>')
+
+    for row, name in [(1,'Mon'), (3,'Wed'), (5,'Fri')]:
+        label(39, 523 + row*17, name)
+    for day, (count, level) in sorted(days.items()):
+        week, row = divmod((day-origin).days, 7)
+        x, y = 90 + week*16.45, 511 + row*17
+        if day.day == 1 and x < 924:
+            label(round(x), 494, day.strftime('%b'))
+        content.append(f'<rect x="{x:.1f}" y="{y}" rx="3" width="13.5" height="14" fill="{colors[level]}">'
+                       f'<title>{day:%d %b %Y} · {count}</title></rect>')
+    label(40, 670, 'Daily contributions')
+    label(748, 670, 'Less')
+    for i, color in enumerate(colors):
+        content.append(f'<rect x="{797+i*21}" y="657" width="15" height="15" rx="3" fill="{color}"/>')
+    label(908, 670, 'More')
+    return '\n'.join(content)
+
+
+def render(data):
     end = max(data)
     start = end - timedelta(days=363)
-    return start, [data[start + timedelta(days=i)] for i in range(364)]
-
-
-def render(start, counts):
+    counts = [data[start + timedelta(days=i)][0] for i in range(364)]
     weekly = [sum(counts[i:i+7]) for i in range(0, 364, 7)]
     streak = best = 0
     for count in counts:
@@ -54,7 +85,7 @@ def render(start, counts):
                (best, 'Best streak · days'), (max(weekly), 'Best week')]
     end = start + timedelta(days=363)
     period = f'{start:%d %b %Y} – {end:%d %b %Y}'
-    svg = [f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 400" width="1000" height="400" font-family="Arial,sans-serif">
+    svg = [f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" width="1000" height="700" font-family="Arial,sans-serif">
 <title>Weekly GitHub activity · {period}</title>
 <desc>{sum(counts)} contributions across {metrics[1][0]} active days. Longest streak in this period was {best} days.</desc>
 <defs>
@@ -68,7 +99,7 @@ def render(start, counts):
 @keyframes rise{{from{{transform:scaleY(.4)}}to{{transform:scaleY(1)}}}}
 }}
 </style>
-<rect width="1000" height="400" rx="20" fill="url(#bg)"/>
+<rect width="1000" height="700" rx="20" fill="url(#bg)"/>
 <path d="M38 49h10l7-17 10 30 8-19 5 6h11" fill="none" stroke="#72cfff" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
 <text x="104" y="56" fill="#eef5ff" font-size="28" font-weight="bold">GitHub activity</text>
 <text x="960" y="54" fill="#aac4ed" text-anchor="end" font-size="20">{period}</text>
@@ -91,9 +122,10 @@ def render(start, counts):
         svg.append(f'<rect class="bar" style="animation-delay:{i*12}ms" x="{x}" y="{342-h}" width="12" height="{h}" rx="3" fill="{fill}"><title>{day:%d %b} · {total}</title></rect>')
         if i%8 == 0:
             svg.append(f'<text x="{x}" y="375" font-size="17" fill="#9eb6db">{day:%d %b}</text>')
+    svg.append(calendar_svg(data))
     svg.append('</svg>')
     return '\n'.join(svg)
 
 
 if __name__ == '__main__':
-    Path('assets/activity.svg').write_text(render(*read_calendar()), encoding='utf-8')
+    Path('assets/activity.svg').write_text(render(read_calendar()), encoding='utf-8')
