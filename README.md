@@ -146,7 +146,7 @@ I built a [drift detector](https://github.com/Adeel450/terraform-drift-detector)
 
 </details>
 
-<img width="100%" src="./assets/activity.svg?v=calendar" alt="GitHub activity · Weekly totals and daily contribution heatmap for the last year, dated snapshot" />
+<img width="100%" src="./assets/contributions.svg" alt="GitHub activity · Weekly totals and daily contribution heatmap for the last year, dated snapshot" />
 
 <details>
 <summary>View live GitHub streak</summary>
@@ -274,7 +274,7 @@ I built a [drift detector](https://github.com/Adeel450/terraform-drift-detector)
 
 </details>
 
-<img width="100%" src="./assets/activity.svg?v=calendar" alt="31 Dec 2025 to 29 Dec 2026 · 238 GitHub contributions across 48 active days · 5-day best streak" />
+<img width="100%" src="./assets/contributions.svg" alt="31 Dec 2025 to 29 Dec 2026 · 238 GitHub contributions across 48 active days · 5-day best streak" />
 
 <details>
 <summary>View live GitHub streak</summary>

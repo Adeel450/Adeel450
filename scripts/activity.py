@@ -128,4 +128,4 @@ def render(data):
 
 
 if __name__ == '__main__':
-    Path('assets/activity.svg').write_text(render(read_calendar()), encoding='utf-8')
+    Path('assets/contributions.svg').write_text(render(read_calendar()), encoding='utf-8')
